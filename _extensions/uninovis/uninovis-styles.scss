@@ -1,0 +1,284 @@
+/*-- scss:defaults --*/
+
+// 1. Google Font
+$font-family-sans-serif: 'Roboto', sans-serif;
+
+// 2. UNINOVIS Farben
+$primary:   #ff6a00;          // UNINOVIS THWS Akzentfarbe – Orange
+$secondary: #4e6470;          // UNINOVIS Core Blue
+$body-bg:   #ffffff;
+$body-color: #343a40;
+
+$success: #4e6470;
+$info:    #ff6a00;
+$warning: #c4515b;
+$danger:  #c4515b;
+
+$link-color:       #ff6a00;
+$link-decoration:  none;
+
+$callout-color-note:      #343a40;
+$callout-color-tip:       #4e6470;
+$callout-color-important: #ff6a00;
+$callout-color-warning:   #c4515b;
+$callout-color-caution:   #c4515b;
+
+// 3. Überschriftengrößen
+$h1-font-size: 2rem;
+$h2-font-size: 1.5rem;
+$h3-font-size: 1.2rem;
+
+/*-- scss:rules --*/
+
+// Hilfsvariablen
+$_orange:       #ff6a00;
+$_blue:         #4e6470;   // UNINOVIS Core Blue
+$_blue-tint:    #f3f6f8;   // UNINOVIS Color Tint
+$_orange-tint:  #f6d8c6;   // UNINOVIS Akzent-Tint
+$_dark:         #343a40;
+$_light-grey:   #e7e7e7;
+
+// Header Bar
+#custom-header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: $_blue;
+  width: 100vw;
+  padding: 0.5em;
+  margin-bottom: 1.5em;
+  transition: all 0.2s ease-in-out;
+}
+
+#custom-header img,
+#custom-header svg {
+  height: 4em;
+  width: auto;
+  margin-left: 2em;
+  transition: transform 0.2s ease-in-out;
+}
+
+#custom-header.shrink {
+  height: 3.2em;
+  padding: 0.2em;
+}
+
+#custom-header.shrink img,
+#custom-header.shrink svg {
+  transform: scale(0.8);
+  margin-top: -0.5em;
+}
+
+#quarto-margin-sidebar.scrollmargin {
+  padding-top: 4em;
+}
+
+body {
+  margin-top: 6em;
+}
+
+.quarto-title-block {
+  padding-bottom: 3em;
+}
+
+@media screen and (max-width: 600px) {
+  #custom-header img,
+  #custom-header svg {
+    height: 3em;
+    width: auto;
+    margin-left: 1.5em;
+  }
+}
+
+// Überschriften
+h1, h2 {
+  color: $_orange;
+  font-weight: 700;
+  margin-top: 2.5em;
+}
+
+h1 .header-section-number, h2 .header-section-number {
+  color: $_orange;
+}
+
+h3 .header-section-number {
+  color: $_dark;
+}
+
+caption {
+  text-align: left;
+}
+
+// TOC
+#toc-title { margin-bottom: 1em; }
+#toc li { margin: 0; }
+
+// Tabs
+.nav-tabs, .nav-tabs .nav-link:hover, .nav-tabs .nav-link:focus {
+  border-radius: 10px 10px 0 0;
+}
+
+.nav-tabs .nav-link.active {
+  background-color: $_orange;
+  color: #fff;
+  border: 0;
+  border-radius: 10px 10px 0 0;
+}
+
+.tab-content {
+  background-color: $_orange;
+  color: #fff;
+  border: 0;
+  border-radius: 0 0 10px 10px;
+}
+
+// Tabellen
+thead { background-color: $_dark; color: #fff; }
+tbody tr.even { background-color: $_light-grey; }
+
+// Blockquote
+blockquote {
+  margin: 2em 0;
+  padding: 1.5em 2em;
+  border-left: 4px solid $_orange;
+  background-color: $_blue-tint;
+  border-radius: 0 8px 8px 0;
+  font-style: italic;
+  color: #555555;
+  position: relative;
+
+  &::before {
+    content: "\201C";
+    font-family: serif;
+    font-size: 4em;
+    position: absolute;
+    left: 10px;
+    top: -10px;
+    color: rgba(78, 100, 112, 0.15);
+    line-height: 1;
+  }
+
+  cite {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.9em;
+    font-style: normal;
+    font-weight: bold;
+    color: $_orange;
+    text-align: right;
+
+    &::before {
+      content: "\2014\0020";
+    }
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Quiz: MC and SC
+.quick-check::before {
+  content: "Select the right answer to see if you're correct.";
+  font-size: 0.9em;
+  color: #6c757d;
+  margin-bottom: 0.7em;
+  display: block;
+}
+
+// Quiz: Drag
+.drag-exercise::before {
+  content: "Select the word and then the corresponding blank. Check your selection when you're done.";
+  font-size: 0.9em;
+  color: #6c757d;
+  margin-bottom: 0.7em;
+  display: block;
+}
+
+// Callout
+.callout-warning {
+  border-left-color: $_orange !important;
+}
+
+// Sidebar Logo
+.sidebar-logo {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+
+  img {
+    max-width: 80%;
+    max-height: 80px;
+    height: auto;
+    width: auto;
+  }
+}
+
+// Sidebar Node Design Element (UNINOVIS)
+.sidebar-node-element {
+  padding: 0.5rem 1rem 1rem;
+  text-align: center;
+  opacity: 0.18;
+
+  img, svg {
+    max-width: 90%;
+    height: auto;
+  }
+}
+
+// Accordion (Details & Summary)
+details {
+  margin-bottom: 1rem;
+  background: #ffffff;
+  border: 1px solid #d6dde1;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(78, 100, 112, 0.06);
+  overflow: hidden;
+}
+
+summary {
+  display: block;
+  position: relative;
+  padding: 15px 15px 15px 50px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.15rem;
+  color: $_blue;
+  background-color: $_blue-tint;
+  transition: background-color 0.2s;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary:hover {
+  background-color: darken($_blue-tint, 4%);
+}
+
+summary::before {
+  content: "\25B6";
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  color: $_blue;
+  transition: transform 0.3s ease;
+}
+
+details[open] summary::before {
+  transform: translateY(-50%) rotate(90deg);
+}
+
+details[open] summary {
+  border-bottom: 1px solid #d6dde1;
+}
+
+details > *:not(summary) {
+  padding: 20px 20px 20px 50px;
+  color: $_dark;
+}
