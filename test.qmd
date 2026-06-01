@@ -1,0 +1,60 @@
+---
+title: "Kostenrechnung – Grundbegriffe"
+author: "Max Mustermann"
+date: today
+lang: de
+format:
+  uninovis-html:
+    toc-depth: 2
+---
+
+# Grundlagen der Kostenrechnung
+
+Die Kostenrechnung ist ein zentrales Instrument des **internen Rechnungswesens**.
+Sie dient der Planung, Steuerung und Kontrolle betrieblicher Prozesse und bildet
+die Grundlage für unternehmerische Entscheidungen wie Preiskalkulation,
+Make-or-Buy-Analysen und Deckungsbeitragsrechnungen.
+
+Im Gegensatz zur Finanzbuchhaltung ist die Kostenrechnung nicht gesetzlich
+normiert – Unternehmen gestalten sie nach ihren eigenen Informationsbedürfnissen.
+
+# Wissenscheck
+
+## Multiple Choice
+
+::: {.quick-check}
+Welche Aussage zur Kostenrechnung ist **korrekt**?
+
+- Die Kostenrechnung ist Teil des externen Rechnungswesens.
+- **Die Kostenrechnung dient der internen Steuerung und Entscheidungsfindung.**
+- Die Kostenrechnung ist gesetzlich vorgeschrieben.
+
+> Die Kostenrechnung (internes Rechnungswesen) richtet sich an das Management
+> und ist nicht wie die Finanzbuchhaltung gesetzlich normiert.
+:::
+
+## Flip Cards – Kostenarten
+
+::: {.flip-card}
+#### Fixkosten
+Kosten, die unabhängig von der produzierten Menge anfallen.  
+**Beispiel:** Miete, Abschreibungen, Gehälter der Geschäftsführung.
+:::
+
+::: {.flip-card}
+#### Variable Kosten
+Kosten, die proportional zur Ausbringungsmenge steigen oder fallen.  
+**Beispiel:** Rohstoffe, Akkordlöhne, Energiekosten je Stück.
+:::
+
+## Lückentext (Drag & Drop)
+
+::: {.drag-exercise}
+Ergänzen Sie die Kostenbegriffe:
+
+*Fixkosten* entstehen unabhängig von der Beschäftigung. *Variable Kosten*
+hingegen verändern sich mit der Ausbringungsmenge. Die Summe beider ergibt
+die *Gesamtkosten* des Unternehmens.
+:::
+````
+
